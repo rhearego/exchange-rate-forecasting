@@ -1,2 +1,41 @@
-# exchange-rate-forecasting
-Ireland–US exchange-rate forecasting using R, purchasing power parity analysis and ARIMA modelling
+# Forecasting the Real Exchange Rate Between Ireland and the US
+
+**Rhea Rego · MSc Business Analytics, University College Cork**
+
+A time-series case study investigating Ireland–US real exchange-rate behaviour through purchasing power parity (PPP), stationarity testing and ARIMA forecasting.
+
+## Three-slide visual overview
+
+Open [the three-slide case study](./index.html) in this repository, or [view the portfolio](https://rhearego.github.io/). The visual overview uses the same blush pink, pale blue, rose and butter-yellow palette as my personal website.
+
+1. **Business question and economic context** — why real exchange-rate movements matter, and how PPP informs the analysis.
+2. **Method and model comparison** — prepare the time series, assess stationarity and compare six ARIMA specifications.
+3. **Forecast and interpretation** — selected AR(1) / ARIMA(1,0,0) specification, ten-step-ahead forecast and the importance of uncertainty intervals.
+
+## Project at a glance
+
+| Area | Detail |
+| --- | --- |
+| Tools | R, time-series analysis |
+| Theme | Real exchange rate and purchasing power parity |
+| Diagnostics | Stationarity testing |
+| Model comparison | Six candidate ARIMA specifications |
+| Selected model | ARIMA(1,0,0), also called AR(1) |
+| Forecast horizon | Ten steps ahead, with uncertainty intervals |
+
+## Analytical workflow
+
+1. Define and construct the real exchange-rate series from relevant economic variables.
+2. Explore the historical time-series pattern and assess stationarity.
+3. Fit six candidate ARIMA specifications and evaluate their suitability.
+4. Select an AR(1) model based on the original academic analysis.
+5. Produce a ten-step forecast with uncertainty intervals, and interpret its limitations.
+
+## Important reproducibility note
+
+This repository currently contains a **portfolio presentation of the reported academic work**. The original dataset, exact sampling frequency, six-model results table, R script, forecast values and diagnostic plots are not yet included here. Numerical performance claims and charted values have intentionally not been invented. Those source artifacts can be added to turn this into a fully reproducible analysis.
+
+## Project links
+
+- [Personal portfolio](https://rhearego.github.io/)
+- [Three-slide case study source](./index.html)
