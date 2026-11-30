@@ -33,7 +33,15 @@ Open [the three-slide case study](./index.html) in this repository, or [view the
 
 ## Important reproducibility note
 
-This repository currently contains a **portfolio presentation of the reported academic work**. The original dataset, exact sampling frequency, six-model results table, R script, forecast values and diagnostic plots are not yet included here. Numerical performance claims and charted values have intentionally not been invented. Those source artifacts can be added to turn this into a fully reproducible analysis.
+This repository currently contains a **portfolio presentation of the reported academic work**. The supplied 264-month dataset and a corrected R script are now included. The visual model-comparison BIC figures and forecast bands were independently calculated using Python conditional sum of squares, and may differ from the R script's exact maximum-likelihood outputs. Run the R script to generate the authoritative R comparison CSV, ten-month forecast CSV and plot. The original draft is preserved outside this repository.
+
+## Reproduce the analysis
+
+1. Clone the repository and install the R packages `forecast` and `tseries`.
+2. Run `Rscript analysis/forecast.R` from the repository root.
+3. Review `model_comparison.csv`, `forecast_10_months.csv`, and `forecast_plot.png` generated locally.
+
+Data: [monthly 2003–2024 source series](./data/exchange_rate_monthly.csv). Corrected code: [analysis/forecast.R](./analysis/forecast.R).
 
 ## Project links
 
